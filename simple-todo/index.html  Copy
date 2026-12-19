@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#125FD1">
+<title>Simple Todo | Strivers</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f1f5fb;
+  color: #17263d;
+}
+main {
+  max-width: 780px;
+  margin: auto;
+  padding: 64px 24px;
+  text-align: center;
+}
+.logo {
+  background: #125fd1;
+  color: white;
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  margin: auto;
+  font-size: 48px;
+  line-height: 76px;
+}
+h1 { font-size: 42px; margin-bottom: 8px; }
+p { color: #64748b; line-height: 1.8; }
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 15px;
+  margin: 36px 0;
+}
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 20px;
+}
+a { color: #125fd1; text-decoration: none; }
+footer { margin-top: 40px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<div class="logo">&#10003;</div>
+<h1>Simple Todo</h1>
+<p>Everything in one place.</p>
+
+<p>Organize your life with a simple, intuitive task
+manager designed for everyday productivity.</p>
+
+<div class="features">
+  <div class="card">
+    <h3>Tasks & Checklists</h3>
+    <p>Plan your day and stay organized.</p>
+  </div>
+  <div class="card">
+    <h3>Lists & Sections</h3>
+    <p>Keep personal, family and work tasks together.</p>
+  </div>
+  <div class="card">
+    <h3>Reminders</h3>
+    <p>Remember what matters most.</p>
+  </div>
+  <div class="card">
+    <h3>Attachments</h3>
+    <p>Keep photos, documents and notes with your tasks.</p>
+  </div>
+  <div class="card">
+    <h3>Calendar & Timeline</h3>
+    <p>View and organize your schedule.</p>
+  </div>
+  <div class="card">
+    <h3>Backup & Restore</h3>
+    <p>Optionally back up your tasks and attachments
+    to your own Google Drive app storage.</p>
+  </div>
+</div>
+
+<h2>Your Data, Your Choice</h2>
+<p>Google account access is optional and is used for
+sign-in, backup and restoration. Simple Todo can
+also be used offline without connecting Google Drive.</p>
+
+<footer>
+<a href="privacy.html">Privacy Policy</a>
+&nbsp; | &nbsp;
+<a href="terms.html">Terms of Service</a>
+<p>Developed by Strivers</p>
+</footer>
+</main>
+</body>
+</html>
