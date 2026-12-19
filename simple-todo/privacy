@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Simple Todo</title>
+<style>
+body {
+    font-family: system-ui, sans-serif;
+    background: #f1f5fb;
+    color: #17263d;
+    line-height: 1.8;
+    margin: 0;
+    padding: 24px;
+}
+main {
+    max-width: 850px;
+    margin: 20px auto;
+    background: white;
+    padding: 32px;
+    border-radius: 20px;
+}
+h1, h2 { color: #125fd1; }
+a { color: #125fd1; }
+</style>
+</head>
+<body>
+<main>
+
+<a href="index.html">← Simple Todo</a>
+
+<h1>Privacy Policy</h1>
+<p><strong>Last updated: December 19, 2026</strong></p>
+
+<p>Simple Todo is developed by Strivers. We respect
+your privacy and aim to provide a secure and
+transparent productivity experience.</p>
+
+<h2>1. Information Stored on Your Device</h2>
+
+<p>Simple Todo stores tasks, notes, checklists,
+lists, sections, reminders, pictures and attachments
+locally on your Android device.</p>
+
+<p>You can use the core task management features
+without connecting a Google account.</p>
+
+<h2>2. Google Account and Google Drive</h2>
+
+<p>Google sign-in is optional. When you connect
+your Google account, Firebase Authentication
+processes your account identifier and email address
+to authenticate your account.</p>
+
+<p>With your permission, Simple Todo uses the Google
+Drive appdata scope to create, verify, update and
+restore backups in its dedicated application
+storage within your Google Drive account.</p>
+
+<p>Simple Todo does not request access to your
+unrelated Google Drive files, Gmail messages,
+contacts or browsing history.</p>
+
+<p>Google user data is used only to provide the
+requested authentication, backup and restoration
+features. We do not sell this data or use your
+Google Drive backup contents for advertising.</p>
+
+<h2>3. Automatic and Manual Backups</h2>
+
+<p>You can choose your backup frequency or disable
+automatic backups in the Backup &amp; Sync settings.
+Backup copies may include tasks, notes, sections,
+pictures and attachments.</p>
+
+<p>Restoring a backup may replace existing local
+data. The application uses backup integrity checks
+and local recovery copies to reduce the risk
+of accidental data loss.</p>
+
+<h2>4. Advertising and Purchases</h2>
+
+<p>Simple Todo may display advertisements through
+Google AdMob. Google may process device identifiers,
+advertising identifiers, IP addresses, interactions
+and diagnostic information for advertising,
+measurement and fraud prevention.</p>
+
+<p>Premium purchases are processed through Google
+Play Billing. The app receives purchase information
+to determine access to premium features, but does
+not directly collect payment card details.</p>
+
+<h2>5. Analytics and Crash Reports</h2>
+
+<p>Optional Firebase Analytics and Firebase Crashlytics
+collection is disabled by default. If enabled,
+these services may process app usage, device
+information and crash diagnostics to improve
+application stability.</p>
+
+<p>You can disable optional diagnostics in Settings.</p>
+
+<h2>6. Data Security</h2>
+
+<p>The application uses Android application storage
+and secure network connections for Google services.
+Optional biometric locking helps prevent unauthorized
+access to the application's interface. It does not
+provide separate encryption of the local database.</p>
+
+<h2>7. Data Retention and Deletion</h2>
+
+<p>Local information remains on your device until
+you delete it, clear the application data or
+uninstall the application. Google Drive backups
+may remain in your Google account until deleted.</p>
+
+<p>To remove cloud backups, disable automatic backups
+on your devices and use the Manage Apps section of
+Google Drive settings to remove Simple Todo's
+hidden application data.</p>
+
+<p>You can sign out and revoke Simple Todo's Google
+account permissions. Signing out alone does not
+delete your existing tasks or backups.</p>
+
+<p>To request deletion of your Simple Todo Firebase
+account or associated data, contact our support
+email below with the subject Simple Todo Account
+Deletion. Never send your Google password.</p>
+
+<p>Information may be retained where required for
+legal, security or fraud prevention purposes.
+Google services are subject to their own retention
+and deletion practices.</p>
+
+<h2>8. Third-Party Services</h2>
+
+<ul>
+<li><a href="https://policies.google.com/privacy">
+Google Privacy Policy</a></li>
+<li><a href="https://firebase.google.com/support/privacy">
+Firebase Privacy and Security</a></li>
+<li><a href="https://support.google.com/admob/answer/6128543">
+Google AdMob</a></li>
+</ul>
+
+<h2>9. Changes to This Policy</h2>
+
+<p>This Privacy Policy may be updated when application
+features or data handling practices change.</p>
+
+<h2>10. Contact Us</h2>
+
+<p>Developer: Strivers</p>
+<p>Email:
+<a href="mailto:strivers.helpdesk@gmail.com">
+strivers.helpdesk@gmail.com</a></p>
+
+<p>&copy; 2026 Strivers. All rights reserved.</p>
+
+</main>
+</body>
+</html>
